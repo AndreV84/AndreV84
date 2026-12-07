@@ -1,7 +1,7 @@
 # Andrei Volodin
 
 **Edge AI, Video Analytics & Linux Systems Engineer**  
-Email: `andre@viziochron.com` | GitHub: `https://github.com/AndreV84` | LinkedIn: `https://www.linkedin.com/in/andrei-volodin-31414a4b`  
+Email: `jobs@viziochron.com` | GitHub: `https://github.com/AndreV84` | LinkedIn: `https://www.linkedin.com/in/andrei-volodin-31414a4b`  
 Status: Active UAE Freelance Residency | Availability: Immediate (Full-time or Contract) | Relocation: Open globally (UAE, US, Canada, EU, Norway, APAC, LATAM)
 
 ---
